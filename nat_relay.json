@@ -1,0 +1,11 @@
+{
+  "listen_ip": "192.168.1.50",
+  "listen_port": 5000,
+  "egress_ip": "10.0.0.50",
+  "target_ip": "10.0.0.100",
+  "target_port": 5000,
+  "protocols": "udp,tcp",
+  "udp_idle_timeout": 120,
+  "log_file": "nat_relay.log",
+  "verbose": false
+}
